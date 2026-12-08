@@ -2,7 +2,10 @@
 
 A tiny macOS menu bar app that keeps your Mac awake — **even with the lid closed**.
 
-Modafin toggles the system-wide `pmset disablesleep` setting, so the Mac never enters sleep mode while it is enabled, whether the screen is open or shut. Handy for long downloads, builds, remote sessions, or running a MacBook in your bag.
+Modafin toggles the system-wide `pmset disablesleep` setting, so the Mac never enters sleep mode while it is enabled, whether the screen is open or shut. Handy for long downloads, builds, remote sessions, or driving an external display with the lid closed.
+
+> [!WARNING]
+> **Do not leave your Mac running inside a bag or sleeve.** With sleep blocked, the Mac keeps working even when the lid is closed, and an enclosed space traps the heat. Its temperature can rise sharply, which may harm the battery and internal components. Turn Modafin off (or choose **Quit**) before putting your Mac away.
 
 ## Why "Modafin"?
 
@@ -31,10 +34,6 @@ open .build/Modafin.app
 - `Resources/` — bundle metadata and the prebuilt app icon.
 - `Tools/MakeIcon.swift` — code that draws the app icon.
 
-## Note
-
-While sleep is blocked with the lid closed, keep an eye on heat and battery — the Mac keeps running at full power.
-
 ## License
 
-[MIT](LICENSE) © 2026 Essam ([EssamSoft](https://github.com/EssamSoft))
+[MIT](LICENSE) © 2026 Essam Salah ([EssamSoft](https://github.com/EssamSoft))
